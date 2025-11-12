@@ -12,6 +12,8 @@ A **React Native (Expo)** mobile application for scheduling meetings, managing c
 - Secure data storage using Expo Secure Store.
 - Responsive design compatible with Android, iOS, and Web.
 
+  [Full Guide to Build a Smart Meeting Scheduling App in React Native.](https://www.sevensquaretech.com/react-native-meeting-scheduling-app-with-code/)
+
 ## 🧩 Tech Stack
 
 - **Framework:** React Native (Expo SDK 50)
